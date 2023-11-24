@@ -1,0 +1,19 @@
+function [direction] = get_direction(x1,y1,z1,x2,y2,z2)
+%   Determine direction of a line segment
+
+if (x1~=x2) && ...
+        (y1==y2) && ...
+        (z1==z2)
+    direction = 'x';
+elseif (y1~=y2) && ...
+        (x2==x2) && ...
+        (z1==z2)
+    direction = 'y';
+elseif (z1~=z2) && ...
+        (x1==x2) && ...
+        (y1==y2)
+    direction = 'z';
+end
+
+end
+
